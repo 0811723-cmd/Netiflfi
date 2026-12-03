@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moj Prvi Sajt</title>
+    <style>
+        /* Osnovno resetovanje i fontovi */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigacija */
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Glavna (Hero) sekcija */
+        .hero {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 12px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #7dd3fc;
+        }
+
+        /* Sekcija sa karticama */
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: #0f172a;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #0284c7;
+        }
+
+        /* Futer */
+        footer {
+            background-color: #1e293b;
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MojSajt</div>
+        <nav>
+            <a href="#pocetna">Početna</a>
+            <a href="#o-meni">O meni</a>
+            <a href="#projekti">Projekti</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <section id="pocetna" class="hero">
+        <h1>Dobrodošli na moj sajt</h1>
+        <p>Ovo je jednostavan, čist i moderan šablon napravljen pomoću HTML-a i CSS-a. Spreman za dalju nadogradnju.</p>
+        <a href="#projekti" class="btn">Pogledaj projekte</a>
+    </section>
+
+    <section id="o-meni" class="container">
+        <h2 class="section-title">Čime se bavim</h2>
+        <div class="cards" id="projekti">
+            <div class="card">
+                <h3>Web Dizajn</h3>
+                <p>Pravljenje modernih i preglednih korisničkih interfejsa koji lepo izgledaju na svim uređajima.</p>
+            </div>
+            <div class="card">
+                <h3>Programiranje</h3>
+                <p>Pisanje čistog, brzog i organizovanog koda za web aplikacije i sisteme.</p>
+            </div>
+            <div class="card">
+                <h3>Mreže i Sistemi</h3>
+                <p>Konfigurisanje računarskih mreža, rutiranje i administracija sistema.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt">
+        <p>&copy; 2026 MojSajt. Sva prava zadržana. | Kontakt: primer@email.com</p>
+    </footer>
+
+</body>
+</html>
